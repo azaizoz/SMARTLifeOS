@@ -1,9 +1,11 @@
-<resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.SMARTLifeOS" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+<resources>
+    <style name="Theme.SmartLifeOS" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/sl_primary</item>
+        <item name="colorOnPrimary">@color/sl_text</item>
+        <item name="colorSurface">@color/sl_card</item>
+        <item name="colorOnSurface">@color/sl_text</item>
+        <item name="android:windowBackground">@color/sl_bg</item>
+        <item name="android:statusBarColor">@color/sl_bg</item>
+        <item name="android:navigationBarColor">@color/sl_surface</item>
     </style>
-
-    <style name="Theme.SMARTLifeOS" parent="Base.Theme.SMARTLifeOS" />
 </resources>

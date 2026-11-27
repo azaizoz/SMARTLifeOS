@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sl_bg">#0B0B1E</color>
+    <color name="sl_surface">#12122B</color>
+    <color name="sl_card">#1B1B3A</color>
+    <color name="sl_stroke">#2E2E5A</color>
+    <color name="sl_primary">#7C5CFF</color>
+    <color name="sl_primary_light">#A18BFF</color>
+    <color name="sl_accent">#4FC3F7</color>
+    <color name="sl_text">#FFFFFF</color>
+    <color name="sl_text_secondary">#A0A3C0</color>
+    <color name="sl_green">#3DDC97</color>
+    <color name="sl_orange">#FFB74D</color>
+    <color name="sl_red">#FF6B6B</color>
+</resources>
